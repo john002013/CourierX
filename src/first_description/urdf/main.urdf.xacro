@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<robot name="bot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+    <xacro:include filename="$(find first_description)/urdf/first_base.xacro"/>
+    <xacro:include filename="$(find first_description)/urdf/gazebo.urdf.xacro"/>
+    <xacro:include filename="$(find first_description)/urdf/ros2_control.xacro"/>
+    <xacro:include filename="$(find first_description)/urdf/sensor.xacro"/>
+</robot>
